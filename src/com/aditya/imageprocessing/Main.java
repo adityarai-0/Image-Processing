@@ -5,6 +5,7 @@ import org.opencv.imgcodecs.Imgcodecs;
 import org.opencv.imgproc.Imgproc;
 import org.opencv.highgui.HighGui;
 
+
 public class Main {
     static {
         System.loadLibrary(Core.NATIVE_LIBRARY_NAME);
